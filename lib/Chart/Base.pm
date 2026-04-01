@@ -1164,7 +1164,7 @@ sub _color_spec_to_rgb {
     my ($self, $role, $spec) = @_; # color role name (from set) for error msg
     my $color = Chart::Property::DataType::Color->new( $spec );
     return croak "Unrecognized color for $role\n" unless ref $color;
-    $color->rgb;
+    $color->values;
 }
 
 ## @fn private int _brushStyles_of_roles
